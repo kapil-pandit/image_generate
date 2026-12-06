@@ -1,0 +1,20 @@
+{
+  "model_id": "Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "batch_size": 1,
+  "learning_rate": 0.0001,
+  "lr_scheduler": "cosine",
+  "train_data_dir": "data_sample",
+  "resolution": 1024,
+  "output_dir": "output/test_lora_simple",
+  "logging_steps": 10,
+  "save_steps": 500,
+  "validation_steps": 500,
+  "seed": 42,
+  "mixed_precision": "bf16",
+  "gradient_checkpointing": true,
+  "gradient_accumulation_steps": 2,
+  "max_train_steps": 50
+}

@@ -1,0 +1,38 @@
+{
+  "target_modules": [
+    "to_q",
+    "to_k",
+    "to_v",
+    "to_out.0",
+    "ff.net.0.proj",
+    "ff.net.2",
+    "proj_in",
+    "proj_out"
+  ],
+  "validation_prompts": [
+    "a beautiful sunset over mountains, highly detailed",
+    "portrait of a cyberpunk character, neon lights",
+    "anime style illustration, vibrant colors",
+    "photorealistic forest landscape, golden hour"
+  ],
+  "model_id": "Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "batch_size": 1,
+  "learning_rate": 0.0001,
+  "lr_scheduler": "cosine",
+  "train_data_dir": "data_sample",
+  "resolution": 1024,
+  "output_dir": "output/test_lora",
+  "logging_steps": 10,
+  "save_steps": 500,
+  "validation_steps": 500,
+  "seed": 42,
+  "mixed_precision": "bf16",
+  "gradient_checkpointing": true,
+  "wandb_project": "sana-lora",
+  "gradient_accumulation_steps": 2,
+  "max_train_steps": 50,
+  "use_wandb": false
+}
